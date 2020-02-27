@@ -1,1 +1,1 @@
-Disciplina de Engenharia de Software / Prof. Rodrigo Noll @ IFRS - Campus Canoas
+Laboratório / Prof. Adriano @ IFRS - Campus Canoas
