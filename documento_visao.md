@@ -3,22 +3,20 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|1.0||
+05/03/2020|1.0|Definição Inicial|Gabriel Siqueira
   
 ## 1. Objetivo  
-_O propósito deste documento é coletar, analisar e definir as necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
-A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos os envolvidos uma descrição compreensível deste e suas macro-funcionalidades.
-O Documento de Visão documenta as necessidades e funcionalidades do sistema_
+Implementar um sistema vinculado ao SIA (Sistema de Informações Acadêmicas) do Instituto Federal do Rio Grande do Sul (IFRS), onde o aluno pode consultar o local e horário de suas aulas.
 
 ## 2. Descrição do Problema  
 <sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
 
 
-O problema de|**DESCREVER O PROBLEMA** 
+O problema de|não existir acesso a informação online sobre salas de aula 
 -------------|-------------------------------------
-afeta|**OS INTERESSADOS AFETADOS PELO PROBLEMA**  
-cujo impacto é|**QUAL É O IMPACTO DO PROBLEMA?** 
-uma boa solução seria|**LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**
+afeta|**todos os alunos, principalmente ingressantes**  
+cujo impacto é|**demasiado tempo perdido procurando salas de aula** 
+uma boa solução seria|**uma aplicação web integrada ao sistema acadêmico, permitindo o acesso direto em qualquer lugar.**
 
 
 ## 3. Definição das Partes Interessadas  
