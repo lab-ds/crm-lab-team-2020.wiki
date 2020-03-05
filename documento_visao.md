@@ -4,6 +4,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/03/2020|1.0|Definição Inicial|Gabriel Siqueira
+05/03/2020|1.0.1|Diretório de equipe|Leonardo Iglesias
   
 ## 1. Objetivo  
 Implementar um sistema onde o aluno pode consultar o local e horário de suas aulas.
@@ -36,7 +37,7 @@ _Arthur Medeiros_ |_Equipe de Documentação_|_Responsável por criar e revisar 
 _Augusto_ |_Equipe de Desenvolvimento_|_Responsável pela implementação do projeto._
 _Bruno Rosa_ |_Equipe de Documentação_|_Responsável por criar e revisar a documentação do projeto._
 _Cristina Vilas-Bôas_ |_Equipe de Desenvolvimento_|_Responsável pela implementação do projeto._
-_Gabriel_ |_Equipe de Diagramação_|_Responsável por criar e revisar os diagramas do projeto._
+_Gabriel Siqueira_ |_Equipe de Diagramação_|_Responsável por criar e revisar os diagramas do projeto._
 _Guilherme_ |_Equipe de Diagramação_|_Responsável por criar e revisar os diagramas do projeto._
 _João Marcos_ |_Equipe de Requisitos_|_Responsável por definir e revisar os requisitos do projeto do projeto._
 _Lara_ |_Equipe de Desenvolvimento_|_Responsável pela implementação do projeto._
