@@ -1,24 +1,26 @@
-# CdU001 - Especificação do Caso de Uso
+# CdU001 - Gerenciar Aula
 
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|1.0||
+|05/03/2020|1.0|Início da especificação|João Marcos e Leonardo
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 
 **Resumo**: resumo do caso de uso.  
-**Tipo**: Concreto / Abstrato  
+**Tipo**: Concreto  
 **Atores**:  
- - *Primário*: Definir o ator primário  
- - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
+ - *Primário*: Professor  
+ - *Secundário*: Aluno 
 
 ## Fluxo Principal de Eventos:
-P1. O ator solicita alguma coisa.  
-P2. O sistema apresenta as opções de consulta e alteração. ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
-P3. O ator escolhe a opção de consulta. ([A1](#a1))   
-P4. ...
+P1. Professor visualiza as aulas já cadastradas, na página "Home - Gerenciar Aulas"   
+P2. O sistema apresenta as opções de consulta, criação, alteração e exclusão ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
+P3. Professor seleciona aula a ser gerenciada ([A1](#a1))   
+P4. O sistema exibe informações da aula selecionada   
+P5. Professor realiza alterações
+P6. Sistema salva alterações
 
 ## Fluxos Alternativos:  
 
