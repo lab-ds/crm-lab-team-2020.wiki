@@ -5,6 +5,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/03/2020|1.0|Definição Inicial|Gabriel Siqueira
 05/03/2020|1.0.1|Diretório de equipe|Leonardo Iglesias
+05/03/2020|1.0.2|Diretório do cliente|Bruno Rosa
   
 ## 1. Objetivo  
 Implementar um sistema onde o aluno pode consultar o local e horário de suas aulas.
@@ -27,7 +28,8 @@ uma boa solução seria|**uma aplicação web, permitindo o acesso direto em qua
 
 Nome|Descrição|Responsabilidades
 -----|------|---------
-_Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
+_Aluno_ |_Estudante do campus_|_Consultar e visualizar as suas aulas_ 
+_Professor_ |_Lecionador do campus_|_Marcar as aulas e notificar os alunos em caso de mudanças no plano previsto_
 
 ### Time de Desenvolvimento
 
