@@ -32,7 +32,19 @@ _Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_D
 
 Nome|Descrição|Responsabilidades
 -----|------|---------
-_Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
+_Arthur Medeiros_ |_Equipe de Documentação_|_Responsável por criar e revisar a documentação do projeto._ 
+_Augusto_ |_Equipe de Desenvolvimento_|_Responsável pela implementação do projeto._
+_Bruno Rosa_ |_Equipe de Documentação_|_Responsável por criar e revisar a documentação do projeto._
+_Cristina Vilas-Bôas_ |_Equipe de Desenvolvimento_|_Responsável pela implementação do projeto._
+_Gabriel_ |_Equipe de Diagramação_|_Responsável por criar e revisar os diagramas do projeto._
+_Guilherme_ |_Equipe de Diagramação_|_Responsável por criar e revisar os diagramas do projeto._
+_João Marcos_ |_Equipe de Requisitos_|_Responsável por definir e revisar os requisitos do projeto do projeto._
+_Lara_ |_Equipe de Desenvolvimento_|_Responsável pela implementação do projeto._
+_Leonardo Iglesias_ |_Equipe de Documentação_|_Responsável por criar e revisar a documentação do projeto._
+_Leonardo de Souza_ |_Equipe de Requisitos_|_Responsável por definir e revisar os requisitos do projeto do projeto._
+_Thiago_ |_Equipe de Diagramação_|_Responsável por criar e revisar os diagramas do projeto._
+_William José_ |_Equipe de Desenvolvimento_|_Responsável pela implementação do projeto._
+
 
 
 
