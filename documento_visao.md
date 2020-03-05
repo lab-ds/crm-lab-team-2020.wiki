@@ -6,6 +6,8 @@ Data|Versão|Descrição|Autor
 05/03/2020|1.0|Definição Inicial|Gabriel Siqueira
 05/03/2020|1.0.1|Diretório de equipe|Leonardo Iglesias
 05/03/2020|1.0.2|Diretório do cliente|Bruno Rosa
+05/03/2020|1.0.3|Proposta de solução|Arthur Medeiros
+05/03/2020|1.0.4|Descrição do produto|Bruno Rosa
   
 ## 1. Objetivo  
 Implementar um sistema onde o aluno pode consultar o local e horário de suas aulas.
@@ -54,14 +56,14 @@ _William José_ |_Equipe de Desenvolvimento_|_Responsável pela implementação 
 ## 4. Descrição do Produto  
 <sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
 
-Para| **CONSUMIDOR FINAL**  
+Para| **Alunos e Professores**  
 ----|------  
-Que | **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE**   
-O   | **NOME DO PRODUTO**   
-É um| **CATEGORIA DO PRODUTO**   
-Que | **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?**   
-Ao contrário| **CONCORRENTES NO MERCADO**   
-Nosso produto| **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**   
+Que | **Por muitas vezes desconhecem o lugar onde terão aula ou qual o professor responsável pela mesma**   
+O   | **OndeEstou**   
+É um| **Software Proprietário**   
+Que | **Mostra onde serão dadas as aulas e em qual dia**   
+Ao contrário| **Do moodle, que mostra somente as disciplinas e o professor, esquecendo de informar corretamente onde e quem é responsável**   
+Nosso produto| **Mostra a localização, o horário e dias que as aulas serão dadas, além de informar qual o professor responsável pela mesma**   
 
 
 ## 5. Necessidades e Funcionalidades do Produto  
@@ -84,8 +86,6 @@ Nosso produto| **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
 _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
-
-Um sistema web que apresenta ao aluno suas aulas no dia e notifica caso tenha alguma alteração em como a aula será dada.
 
 ## 7. Restrições  
 _Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
