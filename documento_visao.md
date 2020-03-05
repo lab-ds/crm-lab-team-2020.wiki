@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 05/03/2020|1.0|Definição Inicial|Gabriel Siqueira
   
 ## 1. Objetivo  
-Implementar um sistema vinculado ao SIA (Sistema de Informações Acadêmicas) do Instituto Federal do Rio Grande do Sul (IFRS), onde o aluno pode consultar o local e horário de suas aulas.
+Implementar um sistema onde o aluno pode consultar o local e horário de suas aulas.
 
 ## 2. Descrição do Problema  
 <sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
@@ -16,7 +16,7 @@ O problema de|não existir acesso a informação online sobre salas de aula
 -------------|-------------------------------------
 afeta|**todos os alunos, principalmente ingressantes**  
 cujo impacto é|**demasiado tempo perdido procurando salas de aula** 
-uma boa solução seria|**uma aplicação web integrada ao sistema acadêmico, permitindo o acesso direto em qualquer lugar.**
+uma boa solução seria|**uma aplicação web, permitindo o acesso direto em qualquer lugar.**
 
 
 ## 3. Definição das Partes Interessadas  
