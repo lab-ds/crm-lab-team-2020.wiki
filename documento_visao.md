@@ -85,6 +85,8 @@ Nosso produto| **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**
 ## 6. Proposta de Solução Tecnológica Escolhida  
 _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
 
+Um sistema web que apresenta ao aluno suas aulas no dia e notifica caso tenha alguma alteração em como a aula será dada.
+
 ## 7. Restrições  
 _Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
 Exemplos de Restrições:  
