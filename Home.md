@@ -7,7 +7,7 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Especificação Do Caso De Uso](./CdU001–GerenciarAula)
+ - [CdU001 - Gerenciar Aula](./CdU001–GerenciarAula)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
