@@ -119,7 +119,7 @@ Nível de benefícios: Critico/Importante/Interessante
 ## 6. Proposta de Solução Tecnológica Escolhida  
 _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
 
-Um sistema web que apresenta ao aluno suas aulas no dia e notifica caso tenha alguma alteração em como a aula será dada.
+Um sistema web que apresenta ao aluno suas aulas no dia e notifica caso tenha alguma alteração em como a aula será dada. Será desenvolvido em Java com o framework Spring. Para execução será necessário um servidor dedicado com 1GB de memória RAM, processador de 2GHz, ao menos 20GB de espaço interno, conexão com a internet e JRE 1.8.0 instalado.
 
 ## 7. Restrições  
 _Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
