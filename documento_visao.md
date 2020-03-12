@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor
 05/03/2020|1.0.3|Proposta de solução|Arthur Medeiros
 05/03/2020|1.0.4|Descrição do produto|Bruno Rosa
 12/03/2020|1.0.5|Funcionalidades|Arthur Medeiros
+12/03/2020|1.0.6|Restrições|Bruno Rosa e Leonardo Iglesias
   
 ## 1. Objetivo  
 Implementar um sistema onde o aluno pode consultar o local e horário de suas aulas.
@@ -103,7 +104,6 @@ _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no proj
 _Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
 Exemplos de Restrições:  
 **Funcionais/Negócio** - O acesso as informações das disciplinas será restrito as quais o aluno estiver matriculado, o mesmo serve para o perfil de professor que irá acessar somente as disciplinas pelas quais é responsável.
-Relacionar as restrições funcionais do sistema. (Ex.: “O sistema não deve permitir a visualização dos dados cadastrais do cliente, caso a declaração esteja cancelada, ou o usuário não pertença à unidade de arquivamento dos fornecedores.”)  
 **Tecnológicas** - O sistema poderá ser acessado apenas por navegadores Mozilla Firefox 73 ou superior e Google Chrome 80 ou superior;
 **Operacionais** - O sistema ficará no servidor do IFRS - Campus Canoas para que todos os professores e alunos possam acessá-los. Somente o ADM poderá gerenciar o Aluno e o Professor. O professor será o único que poderá alterar informações sobre suas aulas, porém a delimitação de que sala ele dará aula é feita pelo ADM.
 
