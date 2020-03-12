@@ -68,13 +68,11 @@ Nosso produto| **Mostra a localização, o horário e dias que as aulas serão d
 
 ## 5. Necessidades e Funcionalidades do Produto  
 
-### 1. Descrição da necessidade do usuário 1  
- - **Benefício**: Critico/Importante/Interessante  
+### 1. Visualizar informações de suas aulas  
+ - **Benefício**: Critico  
  - **Funcionalidades**:  
-    1. Descrição/Nome da Funcionalidade do sistema 1.1  
-       - Atores Envolvidos:  
-    2. Descrição/Nome da Funcionalidade do sistema 1.2  
-       - Atores Envolvidos:  
+    1. Visualizar disciplinas  
+       - Atores Envolvidos: Aluno   
 
 ### 2. Descrição da necessidade do usuário 2   
  - **Benefício**: Critico/Importante/Interessante  
