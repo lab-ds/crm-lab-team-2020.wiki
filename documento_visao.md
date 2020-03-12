@@ -97,6 +97,11 @@ Nível de benefícios: Critico/Importante/Interessante
        - Atores Envolvidos: ADM 
 
 
+### 6. Alertar mudanças nas aulas
+ - **Benefício**: Importante
+    1. Notificar envolvidos:
+       - Atores Envolvidos: Professor, ADM 
+
 ## 6. Proposta de Solução Tecnológica Escolhida  
 _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
 
