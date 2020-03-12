@@ -62,7 +62,7 @@ Para| **Alunos e Professores**
 ----|------  
 Que | **Por muitas vezes desconhecem o lugar onde terão aula ou qual o professor responsável pela mesma**   
 O   | **OndeEstou**   
-É um| **Software Proprietário**   
+É uma| **ferramenta de centralização das aulas, seus locais e professores**   
 Que | **Mostra onde serão dadas as aulas e em qual dia**   
 Ao contrário| **Do moodle, que mostra somente as disciplinas e o professor, esquecendo de informar corretamente onde e quem é responsável**   
 Nosso produto| **Mostra a localização, o horário e dias que as aulas serão dadas, além de informar qual o professor responsável pela mesma**   
