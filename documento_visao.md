@@ -10,13 +10,12 @@ Data|Versão|Descrição|Autor
 05/03/2020|1.0.4|Descrição do produto|Bruno Rosa
 12/03/2020|1.0.5|Funcionalidades|Arthur Medeiros e Bruno Rosa
 12/03/2020|1.0.6|Restrições|Bruno Rosa e Leonardo Iglesias
+12/03/2020|1.0.7|Retirado exemplos e descrições|Bruno Rosa
   
 ## 1. Objetivo  
 Implementar um sistema onde o aluno pode consultar o local e horário de suas aulas.
 
 ## 2. Descrição do Problema  
-<sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
-
 
 O problema de|não existir acesso a informação online sobre salas de aula 
 -------------|-------------------------------------
@@ -26,7 +25,6 @@ uma boa solução seria|**uma aplicação web, permitindo o acesso direto em qua
 
 
 ## 3. Definição das Partes Interessadas  
-
 
 ### Cliente  
 
@@ -56,7 +54,6 @@ _William José_ |_Equipe de Desenvolvimento_|_Responsável pela implementação 
 
 
 ## 4. Descrição do Produto  
-<sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
 
 Para| **Alunos e Professores**  
 ----|------  
@@ -117,13 +114,11 @@ Nível de benefícios: Critico/Importante/Interessante
        - Atores Envolvidos: ADM
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
-_Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
 
 Um sistema web que apresenta ao aluno suas aulas no dia e notifica caso tenha alguma alteração em como a aula será dada. Será desenvolvido em Java com o framework Spring. Para execução será necessário um servidor dedicado com 1GB de memória RAM, processador de 2GHz, ao menos 20GB de espaço interno, conexão com a internet e JRE 1.8.0 instalado.
 
 ## 7. Restrições  
-_Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
-Exemplos de Restrições:   
+
 **Funcionais/Negócio** - O acesso as informações das disciplinas será restrito as quais o aluno estiver matriculado, o mesmo serve para o perfil de professor que irá acessar somente as disciplinas pelas quais é responsável.  
 **Tecnológicas** - O sistema poderá ser acessado apenas por navegadores Mozilla Firefox 73 ou superior e Google Chrome 80 ou superior;  
 **Operacionais** - O sistema ficará no servidor do IFRS - Campus Canoas para que todos os professores e alunos possam acessá-los. Somente o ADM poderá gerenciar o Aluno e o Professor. O professor será o único que poderá alterar informações sobre suas aulas, porém a delimitação de que sala ele dará aula é feita pelo ADM.
