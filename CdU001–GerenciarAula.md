@@ -27,24 +27,31 @@ P7. Sistema retorna para página inicial do gerenciador de aulas.
 
 <a name="a1"/>    
 
-### A1 Título do Fluxo  
-A1.1. Passo do fluxo alternativo.  
-A1.2. Passo do fluxo alternativo.  
-A1.3. Passo do fluxo alternativo.  
+### A1 Criar Aula.  
+A1.1. Professor solicita criar aula.  
+A1.2. Sistema busca salas disponíveis e apresenta formulário de criação de aula.  
+A1.3. Professor preenche os dados solicitados e solicita salvar dados inseridos.  
+A1.4. Sistema salva os dados recebidos e confirma criação da aula.  
+A1.5. Sistema notifica via email os alunos matriculados na matéria.  
 
 <a name="a2"/>
 
-### A2. Título do fluxo.
-A2.1. Passo do fluxo alternativo.  
-A2.2. Passo do fluxo alternativo.  
-A2.3. Passo do fluxo alternativo.  
+### A2. Editar Aula.
+A2.1. Professor solicita editar aula.  
+A2.2. Sistema apresenta formulário de edição de aula com as salas disponíveis para possíveis trocas.  
+A2.3. Professor preenche os dados solicitados e solicita salvar dados inseridos.  
+A2.4. Sistema salva os dados recebidos e confirma edição da aula.  
+A2.5. Sistema notifica via email os alunos matriculados na matéria.  
 
 <a name="a3"/>
 
-### A3. Título do fluxo.
-A3.1. Passo do fluxo alternativo.  
-A3.2. Passo do fluxo alternativo.  
-A3.3. Passo do fluxo alternativo.  
+### A3. Excluir Aula.
+A3.1. Professor solicita excluir aula.  
+A3.2. Sistema solicita confirmação da exclusão da aula.  
+A3.3. Professor confirma solicitação de exclusão.  
+A3.4. Sistema exclui aula.  
+A3.5. Sistema apresenta opção de notificar alunos envolvidos.  
+A3.6. Professor seleciona opção desejada.  
 
 ## Fluxos de Exceção:  
 
