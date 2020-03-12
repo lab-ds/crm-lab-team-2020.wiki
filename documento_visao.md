@@ -10,7 +10,6 @@ Data|Versão|Descrição|Autor
 05/03/2020|1.0.4|Descrição do produto|Bruno Rosa
 12/03/2020|1.0.5|Funcionalidades|Arthur Medeiros e Bruno Rosa
 12/03/2020|1.0.6|Restrições|Bruno Rosa e Leonardo Iglesias
-12/03/2020|1.0.7|Solução Tecnológica|Leonardo Iglesias
   
 ## 1. Objetivo  
 Implementar um sistema onde o aluno pode consultar o local e horário de suas aulas.
@@ -76,7 +75,7 @@ Nível de benefícios: Critico/Importante/Interessante
 ### 1. Visualizar informações de suas aulas  
  - **Benefício**: Critico  
  - **Funcionalidades**:  
-    1. Visualizar disciplinas  
+    1. Visualizar sala 
        - Atores Envolvidos: Aluno   
 
 ### 2. Permitir atualização das informações de uma aula   
@@ -112,10 +111,13 @@ Nível de benefícios: Critico/Importante/Interessante
     1. Gerenciar Credencial:
        - Atores Envolvidos: Professor, ADM, Aluno 
 
-## 6. Proposta de Solução Tecnológica Escolhida (EM DESENVOLVIMENTO)  
-_Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._  
-Implementação utilizando o framework Spring Tools  
-Testes estruturais utilizando a ferramenta Fluentlenium  
+### 8. Delimitar as salas onde os professores farão suas aulas
+ - **Benefício**: Importante
+    1. Gerenciar Sala:
+       - Atores Envolvidos: ADM
+
+## 6. Proposta de Solução Tecnológica Escolhida  
+_Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
 
 ## 7. Restrições  
 _Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
