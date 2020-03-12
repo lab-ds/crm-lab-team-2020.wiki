@@ -5,6 +5,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |05/03/2020|1.0|Início da especificação|João e Leonardo Sousa|
+|12/03/2020|2.0|Feitos fluxos alternativos| João e Leonardo Sousa|
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 
@@ -27,30 +28,40 @@ P7. Sistema retorna para página inicial do gerenciador de aulas.
 
 <a name="a1"/>    
 
-### A1 Título do Fluxo  
-A1.1. Passo do fluxo alternativo.  
-A1.2. Passo do fluxo alternativo.  
-A1.3. Passo do fluxo alternativo.  
+### A1 Criar Aula.  
+A1.1. Professor solicita criar aula.  
+A1.2. Sistema busca salas disponíveis ([E1](#e1)) e apresenta formulário de criação de aula.  
+A1.3. Professor preenche os dados solicitados e solicita salvar dados inseridos.  
+A1.4. Sistema salva os dados recebidos e confirma criação da aula.  
+A1.5. Sistema notifica via email os alunos matriculados na matéria.  
+A1.6. Sistema retorna para página inicial do gerenciador de aulas.   
 
 <a name="a2"/>
 
-### A2. Título do fluxo.
-A2.1. Passo do fluxo alternativo.  
-A2.2. Passo do fluxo alternativo.  
-A2.3. Passo do fluxo alternativo.  
+### A2. Editar Aula.
+A2.1. Professor solicita editar aula.  
+A2.2. Sistema apresenta formulário de edição de aula com as salas disponíveis para possíveis trocas.  
+A2.3. Professor preenche os dados solicitados e solicita salvar dados inseridos.  
+A2.4. Sistema salva os dados recebidos e confirma edição da aula.  
+A2.5. Sistema notifica via email os alunos matriculados na matéria.  
+A2.6. Sistema retorna para página inicial do gerenciador de aulas.   
 
 <a name="a3"/>
 
-### A3. Título do fluxo.
-A3.1. Passo do fluxo alternativo.  
-A3.2. Passo do fluxo alternativo.  
-A3.3. Passo do fluxo alternativo.  
+### A3. Excluir Aula.
+A3.1. Professor solicita excluir aula.  
+A3.2. Sistema solicita confirmação da exclusão da aula.  
+A3.3. Professor confirma solicitação de exclusão.  
+A3.4. Sistema exclui aula.  
+A3.5. Sistema apresenta opção de notificar alunos envolvidos.  
+A3.6. Professor seleciona opção desejada.  
+A3.7. Sistema retorna para página inicial do gerenciador de aulas.   
 
 ## Fluxos de Exceção:  
 
 <a name="e1"/>
 
-### E1. Título do fluxo.  
-E1.1. Passo do fluxo.  
-E1.2. Passo do fluxo.  
-E1.3. Passo do fluxo.  
+### E1. Não Há Salas Disponíveis.  
+E1.1. Sistema não encontra salas disponíveis.  
+E1.2. Sistema informa que não há salas disponíveis.  
+E1.3. Sistema retorna para página inicial do gerenciador de aulas.   
