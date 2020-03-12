@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor
 05/03/2020|1.0.2|Diretório do cliente|Bruno Rosa
 05/03/2020|1.0.3|Proposta de solução|Arthur Medeiros
 05/03/2020|1.0.4|Descrição do produto|Bruno Rosa
+12/03/2020|1.0.5|Funcionalidades|Arthur Medeiros
   
 ## 1. Objetivo  
 Implementar um sistema onde o aluno pode consultar o local e horário de suas aulas.
@@ -68,19 +69,21 @@ Nosso produto| **Mostra a localização, o horário e dias que as aulas serão d
 
 ## 5. Necessidades e Funcionalidades do Produto  
 
+Nível de benefícios: Critico/Importante/Interessante
+
 ### 1. Visualizar informações de suas aulas  
  - **Benefício**: Critico  
  - **Funcionalidades**:  
     1. Visualizar disciplinas  
        - Atores Envolvidos: Aluno   
 
-### 2. Descrição da necessidade do usuário 2   
- - **Benefício**: Critico/Importante/Interessante  
+### 2. Permitir atualização das informações de uma aula   
+ - **Benefício**: Critico  
  - **Funcionalidades**:  
-    1. Descrição/Nome da Funcionalidade do sistema 2.1  
-       - Atores Envolvidos:  
-    2. Descrição/Nome da Funcionalidade do sistema 2.2  
-       - Atores Envolvidos:  
+    1. Gerenciar Aula  
+       - Atores Envolvidos: Professor, ADM  
+    2. Solicitar Mudança de Sala  
+       - Atores Envolvidos: ADM 
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
 _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
