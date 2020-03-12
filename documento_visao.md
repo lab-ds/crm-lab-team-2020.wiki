@@ -85,6 +85,11 @@ Nível de benefícios: Critico/Importante/Interessante
     2. Solicitar Mudança de Sala  
        - Atores Envolvidos: ADM 
 
+### 3. Poder gerenciar os professor
+ - **Benefício**: Critico
+    1. Gerenciar Professores:
+       - Atores Envolvidos: ADM 
+
 ## 6. Proposta de Solução Tecnológica Escolhida  
 _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
 
