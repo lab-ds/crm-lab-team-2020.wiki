@@ -11,6 +11,7 @@ Data|Versão|Descrição|Autor
 12/03/2020|1.0.5|Funcionalidades|Arthur Medeiros e Bruno Rosa
 12/03/2020|1.0.6|Restrições|Bruno Rosa e Leonardo Iglesias
 12/03/2020|1.0.7|Retirado exemplos e descrições|Bruno Rosa
+12/03/2020|1.0.8|Revisão|Bruno Rosa
   
 ## 1. Objetivo  
 Implementar um sistema onde o aluno pode consultar o local e horário de suas aulas.
@@ -79,9 +80,9 @@ Nível de benefícios: Critico/Importante/Interessante
  - **Benefício**: Critico  
  - **Funcionalidades**:  
     1. Gerenciar Aula  
-       - Atores Envolvidos: Professor, ADM  
+       - Atores Envolvidos: Professor 
     2. Solicitar Mudança de Sala  
-       - Atores Envolvidos: ADM 
+       - Atores Envolvidos: Professor, ADM 
 
 ### 3. Poder gerenciar os professor
  - **Benefício**: Critico
