@@ -61,7 +61,7 @@ Para| **Alunos e Professores**
 ----|------  
 Que | **Por muitas vezes desconhecem o lugar onde terão aula ou qual o professor responsável pela mesma**   
 O   | **OndeEstou**   
-É um| **Software Proprietário**   
+É uma| **ferramenta de centralização das aulas, seus locais e professores**   
 Que | **Mostra onde serão dadas as aulas e em qual dia**   
 Ao contrário| **Do moodle, que mostra somente as disciplinas e o professor, esquecendo de informar corretamente onde e quem é responsável**   
 Nosso produto| **Mostra a localização, o horário e dias que as aulas serão dadas, além de informar qual o professor responsável pela mesma**   
@@ -85,11 +85,6 @@ Nível de benefícios: Critico/Importante/Interessante
     2. Solicitar Mudança de Sala  
        - Atores Envolvidos: ADM 
 
-### 3. Poder gerenciar os professor
- - **Benefício**: Critico
-    1. Gerenciar Professores:
-       - Atores Envolvidos: ADM 
-
 ## 6. Proposta de Solução Tecnológica Escolhida  
 _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
 
@@ -97,8 +92,8 @@ _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no proj
 _Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
 Exemplos de Restrições:  
 **Funcionais/Negócio** - Relacionar as restrições funcionais do sistema. (Ex.: “O sistema não deve permitir a visualização dos dados cadastrais do cliente, caso a declaração esteja cancelada, ou o usuário não pertença à unidade de arquivamento dos fornecedores.”)  
-**Tecnológicas** - O aplicativo poderá ser executado nos navegadores Internet Explorer versão 4.0 e Mozilla Firefox;  
-**Operacionais** - Relacionar as restrições operacionais do sistema; mapeamento de Perfil por Funcionalidade. (Ex.: “As bases de assunto e as tabelas de domínio devem estar devidamente criadas no ambiente XPTO para permitir a correta execução do sistema; a funcionalidade XPTO02 só é permitida para o perfil X.”)_
+**Tecnológicas** - O sistema poderá ser acessado apenas por navegadores Mozilla Firefox 73 ou superior e Google Chrome 80 ou superior;  
+**Operacionais** - O sistema ficará no servidor do IFRS - Campus Canoas para que todos os professores e alunos possam acessá-los. Somente o ADM poderá gerenciar o Aluno e o Professor. O professor será o único que poderá alterar informações sobre suas aulas, porém a delimitação de que sala ele dará aula é feita pelo ADM._
  
 
 
