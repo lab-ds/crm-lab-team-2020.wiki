@@ -106,6 +106,11 @@ Nível de benefícios: Critico/Importante/Interessante
     1. Notificar envolvidos:
        - Atores Envolvidos: Professor, ADM 
 
+### 7. Permitir alterações de crendenciais (e-mail, senha)
+ - **Benefício**: Interessante
+    1. Gerenciar Credencial:
+       - Atores Envolvidos: Professor, ADM, Aluno 
+
 ## 6. Proposta de Solução Tecnológica Escolhida  
 _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
 
