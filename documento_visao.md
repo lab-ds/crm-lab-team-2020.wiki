@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 05/03/2020|1.0.2|Diretório do cliente|Bruno Rosa
 05/03/2020|1.0.3|Proposta de solução|Arthur Medeiros
 05/03/2020|1.0.4|Descrição do produto|Bruno Rosa
-12/03/2020|1.0.5|Funcionalidades|Arthur Medeiros
+12/03/2020|1.0.5|Funcionalidades|Arthur Medeiros e Bruno Rosa
 12/03/2020|1.0.6|Restrições|Bruno Rosa e Leonardo Iglesias
   
 ## 1. Objetivo  
@@ -96,6 +96,10 @@ Nível de benefícios: Critico/Importante/Interessante
     1. Gerenciar Alunos:
        - Atores Envolvidos: ADM 
 
+### 5. Permitir a visualização das alterações feitas nas trocas de sala de aula
+ - **Benefício**: Interessante
+    1. Gerar LOG:
+       - Atores Envolvidos: Professor, ADM 
 
 ### 6. Alertar mudanças nas aulas
  - **Benefício**: Importante
